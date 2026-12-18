@@ -2,10 +2,9 @@ cask "murmur" do
   version "0.5.4"
   sha256 "12894bdb18e92887b31621ae41425a00c543c652eac5cfe972b4c384482788c2"
 
-  url "https://github.com/MatoMusha/murmur-releases/releases/download/v#{version}/Murmur.dmg",
-      verified: "github.com/MatoMusha/murmur-releases/"
+  url "https://github.com/MatoMusha/murmur-releases/releases/download/v#{version}/Murmur.dmg"
   name "Murmur"
-  desc "Talk to your coding agent from anywhere on your Mac"
+  desc "Voice front end for coding agents"
   homepage "https://github.com/MatoMusha/murmur-releases"
 
   livecheck do
@@ -13,7 +12,9 @@ cask "murmur" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :tahoe"
+  auto_updates true
+  depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "Murmur.app"
 
