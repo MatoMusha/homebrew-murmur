@@ -1,6 +1,6 @@
 cask "murmur" do
-  version "0.6.3"
-  sha256 "7fa00245fb7ced06aa2515c1787defd8e8cf63ee978a99117a3d8e393fbf5a21"
+  version "0.7.0"
+  sha256 "5829215822fda5faec787ad00481b9936b100a64a3299f7bf06f0e8f17c14ca1"
 
   url "https://github.com/MatoMusha/murmur-releases/releases/download/v#{version}/Murmur.dmg"
   name "Murmur"
