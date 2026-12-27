@@ -1,9 +1,9 @@
 cask "murmur" do
-  version "0.7.1"
-  sha256 "17975729268c655beb0197daf24a1e99194e29c1cac538e468ec7b816effc2bf"
+  version "0.7.2"
+  sha256 "827978abb40cb21a01f270810c5d2004dbb17da6276330b56c37e64aaf9eeadc"
 
   url "https://github.com/MatoMusha/murmur-releases/releases/download/v#{version}/Murmur.dmg"
-  name "Murmur"
+  name "Murmour"
   desc "Voice front end for coding agents"
   homepage "https://github.com/MatoMusha/murmur-releases"
 
